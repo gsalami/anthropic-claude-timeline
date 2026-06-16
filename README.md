@@ -4,7 +4,9 @@ Eine interaktive, quellengeprüfte Chronologie **aller** Feature-, Modell- und P
 von Anthropic / Claude im ersten Halbjahr 2026 — über App, Claude Code, Cowork, Plattform/API,
 Integrationen, Modelle und Enterprise hinweg. **71 Einträge**, jeder mit Link zur offiziellen Mitteilung.
 
-➡️ **[Live ansehen](https://USER.github.io/REPO/)** · oder lokal: `index.html` im Browser öffnen.
+➡️ **[Live ansehen](https://gu.kuble.com/anthropic-claude-timeline/)** · oder lokal: `index.html` im Browser öffnen.
+
+Die Seite besteht aus statischen Dateien und ist ohne Build deploybar, z. B. unter `/anthropic-claude-timeline/`.
 
 ## Features
 
